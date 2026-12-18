@@ -31,4 +31,4 @@ I build cozy desktop apps, small focused utilities, and playful experiments<br>d
 
 🇷🇺 Native Russian speaker. English when shipping.
 
-<!-- This repository powers the public @beerluvvv profile. -->
+<!-- This repository powers the public @beerluvvv GitHub profile. -->
