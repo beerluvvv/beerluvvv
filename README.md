@@ -15,7 +15,6 @@ I build cozy desktop apps, small focused utilities, and playful experiments<br>d
 
 <p>
   <a href="https://github.com/beerluvvv/MochiBreak"><img src="./assets/badges/mochibreak.svg" height="30" alt="MochiBreak"></a>
-  <a href="https://github.com/beerluvvv/LuminaRef"><img src="./assets/badges/luminaref.svg" height="30" alt="LuminaRef"></a>
   <img src="./assets/badges/vibe-coding.svg" height="30" alt="Vibe Coding">
   <img src="./assets/badges/rust.svg" height="30" alt="Rust">
 </p>
