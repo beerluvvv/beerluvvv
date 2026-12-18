@@ -24,7 +24,7 @@ I build cozy desktop apps, small focused utilities, and playful experiments<br>d
 ### 🌙 Featured projects
 
 - **[MochiBreak](https://github.com/beerluvvv/MochiBreak)** — cozy Rust desktop stretch & break reminder with a pixel-art wizard cat, 6 handcrafted themes, native Win32 popups, system tray, and global hotkeys.
-- **[LuminaRef](https://github.com/beerluvvv/LuminaRef)** — lightweight visual reference & workspace tool.
+
 
 🇷🇺 Native Russian speaker. English when shipping.
 
