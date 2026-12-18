@@ -9,9 +9,7 @@ I build cozy desktop apps, small focused utilities, and playful experiments<br>d
 **Vibe-coded software. Cozy details.**
 
 <pre>
-🤖 Vibe coding • AI agents • rapid prototyping
-🦀 Rust • egui / eframe • native Windows desktop apps
-✨ Cozy interfaces • pixel-art touches • system tray tools
+✨ Vibe coding • AI agents • rapid prototyping
 ☕ Shipping small ideas fast and polishing how they feel
 </pre>
 
